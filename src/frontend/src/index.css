@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=DM+Serif+Display&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0.97 0.008 230;
+    --foreground: 0.18 0.025 240;
+    --card: 1 0 0;
+    --card-foreground: 0.18 0.025 240;
+    --popover: 1 0 0;
+    --popover-foreground: 0.18 0.025 240;
+    --primary: 0.52 0.18 232;
+    --primary-foreground: 0.98 0.005 230;
+    --secondary: 0.55 0.14 196;
+    --secondary-foreground: 0.98 0.005 196;
+    --muted: 0.93 0.015 230;
+    --muted-foreground: 0.52 0.03 240;
+    --accent: 0.9 0.04 196;
+    --accent-foreground: 0.3 0.1 196;
+    --destructive: 0.55 0.22 25;
+    --destructive-foreground: 0.98 0.005 25;
+    --success: 0.55 0.15 155;
+    --success-foreground: 0.98 0.005 155;
+    --warning: 0.75 0.16 75;
+    --warning-foreground: 0.2 0.06 75;
+    --border: 0.88 0.02 230;
+    --input: 0.88 0.02 230;
+    --ring: 0.52 0.18 232;
+    --radius: 0.625rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
